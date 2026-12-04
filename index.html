@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krishna's Academies</title>
+<meta name="description" content="One app for Agastya Academy, Vishwamitra and Garuda GATE Academy.">
+<meta name="theme-color" content="#f5f5f7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Academies">
+<style>
+/* Plan: phone-first app shell. One column, three big cards on Home, one screen per academy, fixed bottom tab bar. One accent colour per academy. */
+:root{--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--ink2:#6e6e73;--line:#e3e3e8;--bar:rgba(255,255,255,.92);
+--aga:#0a66d8;--vis:#1b6b3a;--gar:#3a2fb8;--acc:var(--ink);color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--ink2:#a1a1a6;--line:#2c2c2f;--bar:rgba(22,22,24,.92);
+--aga:#4b9bff;--vis:#4cc27a;--gar:#8f86ff;color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,p{margin:0}
+main{max-width:560px;margin:0 auto;padding:calc(20px + env(safe-area-inset-top)) 16px calc(104px + env(safe-area-inset-bottom))}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px;border-radius:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.view{padding-top:8px}
+.js .view{display:none}
+.js .view.on{display:block}
+.top{padding:12px 4px 20px}
+.top h1{font-size:30px;line-height:1.15;letter-spacing:-.02em;font-weight:700}
+.top p{color:var(--ink2);margin-top:6px}
+.mark{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:24px;background:var(--acc)}
+.pick{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin-bottom:12px;min-height:88px}
+.pick:active{transform:scale(.985)}
+.pick b{display:block;font-size:19px;letter-spacing:-.01em}
+.pick .txt>span{display:block;color:var(--ink2);font-size:15px}
+.pick .go{margin-left:auto;color:var(--ink2);font-size:22px}
+.txt{min-width:0}
+.hint{color:var(--ink2);font-size:14px;padding:10px 4px 0}
+</style>
+<section class="view on" id="v-home">
+  <div class="top">
+    <h1>Choose your academy</h1>
+    <p>Tap one to see courses and start learning.</p>
+  </div>
+  <a class="pick" href="#agastya" style="--acc:var(--aga)"><span class="mark" aria-hidden="true">A</span><span class="txt"><b>Agastya Academy</b><span>Classes 1–12 · JEE · NEET</span></span><span class="go" aria-hidden="true">›</span></a>
+  <a class="pick" href="#vishwamitra" style="--acc:var(--vis)"><span class="mark" aria-hidden="true">V</span><span class="txt"><b>Vishwamitra</b><span>UPSC · all State PSCs</span></span><span class="go" aria-hidden="true">›</span></a>
+  <a class="pick" href="#garuda" style="--acc:var(--gar)"><span class="mark" aria-hidden="true">G</span><span class="txt"><b>Garuda GATE Academy</b><span>GATE · every engineering branch</span></span><span class="go" aria-hidden="true">›</span></a>
+  </section>
+
+<style>
+.head{display:flex;align-items:center;gap:14px;padding:12px 4px 18px}
+.head h1{font-size:24px;line-height:1.2;letter-spacing:-.02em}
+.head p{color:var(--ink2);font-size:15px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font-weight:600;background:var(--acc);color:#fff;margin-bottom:10px;padding:0 16px;text-align:center}
+.btn.line{background:transparent;color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc)}
+@media (prefers-color-scheme:dark){.btn{color:#000}.mark{color:#000}}
+.btn:active,.row:active{opacity:.7}
+.label{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2);padding:18px 4px 8px}
+.list{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.row{display:flex;align-items:center;gap:12px;padding:14px 16px;min-height:60px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row b{display:block;font-weight:600}
+.row .txt>span{display:block;color:var(--ink2);font-size:14px}
+.row .go{margin-left:auto;color:var(--ink2);font-size:20px}
+.small{color:var(--ink2);font-size:14px;padding:12px 4px 0}
+</style>
+<section class="view" id="v-agastya" style="--acc:var(--aga)">
+  <div class="head"><span class="mark" aria-hidden="true">A</span><div class="txt"><h1>Agastya Academy</h1><p>From Class 1 to IIT and AIIMS</p></div></div>
+  <a class="btn" href="agastya/index.html">Open</a>
+  <div class="label">What you can do</div>
+  <div class="list">
+    <a class="row" href="agastya/index.html#school"><span class="txt"><b>Classes 1 to 12</b><span>CBSE, NCERT and State Boards</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="agastya/index.html#jee"><span class="txt"><b>JEE Main &amp; Advanced</b><span>Physics, Chemistry, Mathematics</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="agastya/index.html#neet"><span class="txt"><b>NEET UG</b><span>Biology, Physics, Chemistry</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="agastya/index.html#practice"><span class="txt"><b>Practice questions</b><span>With full solutions</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="agastya/index.html#pyqs"><span class="txt"><b>Previous year papers</b><span>JEE, NEET, CBSE, State Boards</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="agastya/index.html#videos"><span class="txt"><b>Video lessons</b><span>Sorted by class and exam</span></span><span class="go" aria-hidden="true">›</span></a>
+  </div>
+</section>
+
+<section class="view" id="v-vishwamitra" style="--acc:var(--vis)">
+  <div class="head"><span class="mark" aria-hidden="true">V</span><div class="txt"><h1>Vishwamitra</h1><p>UPSC and every State PSC</p></div></div>
+  <a class="btn" href="vishwamitra/index.html">Open</a>
+  <a class="btn line" href="https://www.youtube.com/@VishwamitraUPSC" target="_blank" rel="noopener">Watch on YouTube</a>
+  <div class="label">What you can do</div>
+  <div class="list">
+    <a class="row" href="vishwamitra/index.html#current-affairs"><span class="txt"><b>Daily current affairs</b><span>Mapped to the syllabus</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="vishwamitra/index.html#quiz"><span class="txt"><b>Daily quiz</b><span>Five minutes, eight questions</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="vishwamitra/index.html#newspapers"><span class="txt"><b>Newspaper desk</b><span>National, regional and government sources</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="vishwamitra/index.html#states"><span class="txt"><b>States &amp; PSCs</b><span>Find your state's commission and exam</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="vishwamitra/index.html#upsc"><span class="txt"><b>UPSC exam pattern</b><span>Prelims, Mains, Interview</span></span><span class="go" aria-hidden="true">›</span></a>
+    <a class="row" href="vishwamitra/index.html#programs"><span class="txt"><b>Programs</b><span>Foundation, test series, answer writing</span></span><span class="go" aria-hidden="true">›</span></a>
+  </div>
+</section>
+
+<section class="view" id="v-garuda" style="--acc:var(--gar)">
+  <div class="head"><span class="mark" aria-hidden="true">G</span><div class="txt"><h1>Garuda GATE Academy</h1><p>GATE coaching for every branch</p></div></div>
+  <a class="btn" href="garuda/index.html">Open</a>
+  <a class="btn line" href="https://wa.me/916303264958" target="_blank" rel="noopener">WhatsApp +91 63032 64958</a>
+  <a class="btn line" href="https://www.youtube.com/@garudagateacademy" target="_blank" rel="noopener">Watch on YouTube</a>
+  <div class="label">What we offer</div>
+  <div class="list">
+    <div class="row"><span class="txt"><b>Full GATE course</b><span>Classroom in Hyderabad and live online</span></span></div>
+    <div class="row"><span class="txt"><b>Test series</b><span>GATE-format mock tests</span></span></div>
+    <div class="row"><span class="txt"><b>Free PYQs and notes</b><span>Previous year questions for practice</span></span></div>
+    <div class="row"><span class="txt"><b>1-on-1 mentorship</b><span>Personal guidance for your branch</span></span></div>
+  </div>
+  <p class="small">Tap Open for tests, PYQs and branch pages.</p>
+</section>
+</main>
+
+<style>
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--bar);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs div{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.tabs a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;font-size:11.5px;font-weight:600;color:var(--ink2)}
+.tabs i{font-style:normal;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:14px;font-weight:700;border:1.5px solid currentColor}
+.tabs a.on{color:var(--acc)}
+.tabs a.on i{background:var(--acc);border-color:var(--acc);color:var(--card)}
+</style>
+<nav class="tabs" aria-label="Sections"><div>
+  <a href="#home" data-v="home"><i aria-hidden="true">⌂</i>Home</a>
+  <a href="#agastya" data-v="agastya" style="--acc:var(--aga)"><i aria-hidden="true">A</i>Agastya</a>
+  <a href="#vishwamitra" data-v="vishwamitra" style="--acc:var(--vis)"><i aria-hidden="true">V</i>Vishwamitra</a>
+  <a href="#garuda" data-v="garuda" style="--acc:var(--gar)"><i aria-hidden="true">G</i>Garuda</a>
+</div></nav>
+
+<script>
+(function(){
+  var VIEWS=["home","agastya","vishwamitra","garuda"];
+  document.documentElement.classList.add("js");
+  function show(){
+    var h=(location.hash||"").slice(1), v=VIEWS.indexOf(h)>-1?h:"home";
+    VIEWS.forEach(function(x){document.getElementById("v-"+x).classList.toggle("on",x===v);});
+    [].forEach.call(document.querySelectorAll(".tabs a"),function(a){
+      var on=a.getAttribute("data-v")===v;
+      a.classList.toggle("on",on);
+      if(on)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+    });
+    window.scrollTo(0,0);
+  }
+  window.addEventListener("hashchange",show);
+  show();
+})();
+</script>
+</body>
+</html>

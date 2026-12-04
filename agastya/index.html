@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agastya Academy</title>
+<meta name="description" content="Agastya Academy: CBSE, NCERT and State Board classes 1 to 12, plus JEE and NEET coaching with PYQs, practice questions and video lessons.">
+<meta name="theme-color" content="#f5f5f7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Agastya">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+/* Layout idea: Apple-style product page. Frosted top bar, big quiet headlines, tile grids on soft grey, one blue accent and a saffron marker for the brand. */
+:root{
+  --bg:#ffffff; --bg-alt:#f5f5f7; --ink:#1d1d1f; --ink-2:#6e6e73; --line:#d2d2d7;
+  --accent:#0a66d8; --accent-ink:#ffffff; --saffron:#e8900c;
+  --good:#1f8a4c; --bad:#c9302c; --tile:#ffffff;
+  --display:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --body:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;
+  --r:18px; --nav-bg:rgba(245,245,247,.8);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#000; --bg-alt:#111113; --ink:#f5f5f7; --ink-2:#a1a1a6; --line:#333336;
+  --accent:#2f8cff; --saffron:#ffb340; --good:#3fbf74; --bad:#ff5a52; --tile:#1c1c1e; --nav-bg:rgba(22,22,23,.8); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#000; --bg-alt:#111113; --ink:#f5f5f7; --ink-2:#a1a1a6; --line:#333336;
+  --accent:#2f8cff; --saffron:#ffb340; --good:#3fbf74; --bad:#ff5a52; --tile:#1c1c1e; --nav-bg:rgba(22,22,23,.8); color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.47;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(40px,7vw,72px);line-height:1.05;font-weight:700}
+h2{font-size:clamp(30px,4.5vw,48px);line-height:1.1;font-weight:700}
+h3{font-size:21px;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.muted{color:var(--ink-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:52px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--ink);font-size:17px;white-space:nowrap}
+.brand:hover{text-decoration:none}
+.brand img{width:26px;height:26px;border-radius:7px}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{color:var(--ink);font-size:14px;padding:6px 11px;border-radius:980px;white-space:nowrap}
+.links a:hover{text-decoration:none;background:var(--bg-alt)}
+.links a.on{background:var(--ink);color:var(--bg)}
+@media (max-width:720px){.nav .wrap{height:auto;flex-wrap:wrap;padding-top:8px;padding-bottom:8px;gap:6px}.links{margin-left:0;width:100%}}
+
+/* sections */
+section.view{display:none}
+section.view.on{display:block}
+.band{padding:72px 0}
+.band.alt{background:var(--bg-alt)}
+.hero{padding:72px 0 56px;text-align:center}
+.hero p.lede{font-size:clamp(19px,2.4vw,24px);color:var(--ink-2);max-width:640px;margin:18px auto 0}
+.eyebrow{font-size:14px;font-weight:600;color:var(--saffron);letter-spacing:.02em;margin-bottom:10px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;gap:6px;border:0;cursor:pointer;font:inherit;font-size:17px;padding:11px 22px;border-radius:980px;background:var(--accent);color:var(--accent-ink)}
+.btn:hover{text-decoration:none;filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.btn.small{font-size:14px;padding:7px 14px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.head p{max-width:560px;margin-top:10px;font-size:19px}
+
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.tile{background:var(--tile);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:10px;color:var(--ink);border:1px solid transparent}
+.band:not(.alt) .tile{background:var(--bg-alt)}
+a.tile:hover{text-decoration:none;border-color:var(--line);transform:translateY(-2px)}
+a.tile{transition:transform .2s,border-color .2s}
+.tile .k{font-size:13px;font-weight:600;color:var(--ink-2);text-transform:uppercase;letter-spacing:.06em}
+.tile .more{margin-top:auto;color:var(--accent);font-size:15px}
+.big{font-family:var(--display);font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+
+/* class picker */
+.seg{display:inline-flex;background:var(--bg-alt);border-radius:980px;padding:3px;gap:2px;flex-wrap:wrap}
+.band.alt .seg{background:var(--tile)}
+.seg button{border:0;background:transparent;font:inherit;font-size:14px;padding:7px 14px;border-radius:980px;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--bg)}
+.classes{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:10px;margin:24px 0}
+.classes button{font:inherit;border:1px solid var(--line);background:var(--tile);color:var(--ink);border-radius:14px;padding:14px 6px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+.classes button b{font-family:var(--display);font-size:28px;line-height:1}
+.classes button span{font-size:12px;color:var(--ink-2)}
+.classes button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.classes button.on span{color:#ffffffcc}
+.panel{background:var(--tile);border-radius:var(--r);padding:26px;border:1px solid var(--line)}
+.subjects{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 18px}
+.chip{border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:14px;padding:6px 13px;border-radius:980px;cursor:pointer}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chapters{list-style:none;margin:0;padding:0;counter-reset:ch}
+.chapters li{display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid var(--line);counter-increment:ch}
+.chapters li::before{content:counter(ch,decimal-leading-zero);font-variant-numeric:tabular-nums;color:var(--ink-2);font-size:14px;width:24px}
+.chapters li .t{flex:1;min-width:0}
+.chapters li .acts{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.note{font-size:14px;color:var(--ink-2);margin-top:14px}
+
+/* exam pages */
+.syll{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.syll ul{margin:6px 0 0;padding-left:18px;color:var(--ink-2);font-size:15px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px;margin-bottom:28px}
+.fact{background:var(--tile);border-radius:var(--r);padding:20px}
+.band:not(.alt) .fact{background:var(--bg-alt)}
+.fact .big{font-size:34px}
+.fact span{display:block;font-size:14px;color:var(--ink-2);margin-top:6px}
+
+/* quiz */
+.quiz{display:grid;grid-template-columns:260px 1fr;gap:20px;align-items:start}
+@media (max-width:820px){.quiz{grid-template-columns:1fr}}
+.filters{display:flex;flex-direction:column;gap:18px}
+.filters label{font-size:13px;font-weight:600;color:var(--ink-2);text-transform:uppercase;letter-spacing:.06em;display:block;margin-bottom:6px}
+.filters select{width:100%;font:inherit;font-size:15px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--tile);color:var(--ink)}
+.score{display:flex;gap:16px;font-variant-numeric:tabular-nums}
+.score div{flex:1;background:var(--tile);border-radius:14px;padding:12px 14px;border:1px solid var(--line)}
+.score b{display:block;font-size:24px;font-family:var(--display)}
+.score span{font-size:12px;color:var(--ink-2)}
+.qcard{background:var(--tile);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.qmeta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pill{font-size:12px;font-weight:600;padding:3px 10px;border-radius:980px;background:var(--bg-alt);color:var(--ink-2)}
+.pill.pyq{background:color-mix(in srgb,var(--saffron) 18%,transparent);color:var(--saffron)}
+.qtext{font-size:20px;line-height:1.45;margin-bottom:18px}
+.opts{display:grid;gap:10px}
+.opts button{text-align:left;font:inherit;font-size:17px;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:flex;gap:12px}
+.opts button .l{font-weight:600;color:var(--ink-2);width:18px}
+.opts button:hover:not(:disabled){border-color:var(--accent)}
+.opts button.right{border-color:var(--good);background:color-mix(in srgb,var(--good) 12%,transparent)}
+.opts button.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
+.opts button:disabled{cursor:default}
+.exp{margin-top:16px;padding:14px 16px;border-radius:14px;background:var(--bg-alt);font-size:15px;display:none}
+.exp.on{display:block}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:20px;gap:10px;flex-wrap:wrap}
+.qnav .count{font-size:14px;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+/* pyq + videos */
+.paper{display:flex;flex-direction:column;gap:8px}
+.years{display:flex;gap:6px;flex-wrap:wrap}
+.years a{font-size:13px;padding:4px 10px;border-radius:980px;border:1px solid var(--line);color:var(--ink);font-variant-numeric:tabular-nums}
+.years a:hover{text-decoration:none;border-color:var(--accent)}
+.vid{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden}
+.thumb{aspect-ratio:16/9;display:grid;place-items:center;position:relative;color:#fff;font-family:var(--display);font-weight:700;font-size:22px;padding:16px;text-align:center}
+.thumb .play{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.45);display:grid;place-items:center}
+.vid .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px}
+.vid .body small{color:var(--ink-2);font-size:13px}
+.banner{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--tile);border:1px dashed var(--line);border-radius:var(--r);padding:18px 22px;margin-bottom:24px}
+
+/* enquiry */
+form.enq{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+form.enq .full{grid-column:1/-1}
+@media (max-width:600px){form.enq{grid-template-columns:1fr}}
+form.enq input,form.enq select{font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--tile);color:var(--ink);width:100%}
+.ok{color:var(--good);font-size:15px;min-height:1.4em}
+
+footer{padding:36px 0 48px;font-size:13px;color:var(--ink-2);border-top:1px solid var(--line);background:var(--bg-alt)}
+footer .wrap{display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#home"><img src="data:image/png;base64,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" alt="">Agastya Academy</a>
+    <div class="links" id="links">
+      <a href="#home">Home</a>
+      <a href="#school">Classes 1–12</a>
+      <a href="#jee">JEE</a>
+      <a href="#neet">NEET</a>
+      <a href="#pyqs">PYQs</a>
+      <a href="#practice">Practice</a>
+      <a href="#videos">Videos</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section class="view" id="v-home">
+  <div class="hero wrap">
+    <div class="eyebrow">Agastya Academy · Agastya Patashala</div>
+    <h1>From Class 1 to IIT and AIIMS.</h1>
+    <p class="lede">CBSE, NCERT and State Board lessons for every class, plus JEE and NEET coaching with previous year questions, practice sets and video classes.</p>
+    <div class="cta">
+      <a class="btn" href="#school">Choose your class</a>
+      <a class="btn ghost" href="#practice">Start practising</a>
+    </div>
+  </div>
+  <div class="band alt">
+    <div class="wrap">
+      <div class="grid g2">
+        <a class="tile" href="#school"><span class="k">School</span><h3>Classes 1 to 12</h3><p class="muted">CBSE / NCERT and State Boards. Chapter-wise videos and practice for every class.</p><span class="more">Open classes ›</span></a>
+        <a class="tile" href="#jee"><span class="k">Coaching</span><h3>JEE Main &amp; Advanced</h3><p class="muted">Physics, Chemistry and Mathematics for Class 11, 12 and droppers.</p><span class="more">Explore JEE ›</span></a>
+        <a class="tile" href="#neet"><span class="k">Coaching</span><h3>NEET UG</h3><p class="muted">Biology, Physics and Chemistry built on the NCERT line by line.</p><span class="more">Explore NEET ›</span></a>
+        <a class="tile" href="#pyqs"><span class="k">Exam papers</span><h3>Previous Year Questions</h3><p class="muted">Year-wise papers for JEE, NEET, CBSE and State Boards in one place.</p><span class="more">Open PYQs ›</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap">
+      <div class="facts">
+        <div class="fact"><div class="big">12</div><span>classes covered, 1 to 12</span></div>
+        <div class="fact"><div class="big">3</div><span>tracks: Boards, JEE, NEET</span></div>
+        <div class="fact"><div class="big" id="qcount">0</div><span>practice questions with solutions</span></div>
+        <div class="fact"><div class="big">Free</div><span>video lessons on YouTube</span></div>
+      </div>
+      <div class="head"><div><h2>Talk to us about admission.</h2><p class="muted">Leave your details and we will call you about batches, timings and fees.</p></div></div>
+      <form class="enq" id="enq">
+        <input id="enq-name" placeholder="Student name" required aria-label="Student name">
+        <input id="enq-phone" placeholder="Phone number" inputmode="tel" required aria-label="Phone number">
+        <select id="enq-course" aria-label="Course">
+          <option>Classes 1–5</option><option>Classes 6–8</option><option>Class 9–10 Boards</option><option>Class 11–12 Boards</option><option>JEE Main &amp; Advanced</option><option>NEET UG</option>
+        </select>
+        <select id="enq-board" aria-label="Board">
+          <option>CBSE / NCERT</option><option>Telangana State Board</option><option>Andhra Pradesh State Board</option><option>Other State Board</option>
+        </select>
+        <div class="full" style="display:flex;gap:14px;align-items:center;flex-wrap:wrap"><button class="btn" type="submit">Request a call back</button><span class="ok" id="enq-ok" role="status"></span></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- SCHOOL -->
+<section class="view" id="v-school">
+  <div class="band">
+    <div class="wrap">
+      <div class="head">
+        <div><div class="eyebrow">School</div><h2>Pick your board and class.</h2><p class="muted">Every chapter links to its video lesson and a practice set.</p></div>
+        <div class="seg" id="boards" role="tablist" aria-label="Board"></div>
+      </div>
+      <div class="classes" id="classes"></div>
+      <div class="panel" id="classPanel"></div>
+    </div>
+  </div>
+</section>
+
+<!-- JEE -->
+<section class="view" id="v-jee">
+  <div class="hero wrap">
+    <div class="eyebrow">Coaching</div>
+    <h1>JEE Main &amp; Advanced.</h1>
+    <p class="lede">Concepts first, then problem solving at exam speed. Physics, Chemistry and Mathematics for Class 11, 12 and droppers.</p>
+    <div class="cta"><a class="btn" href="#practice" data-preset="JEE">Practise JEE questions</a><a class="btn ghost" href="#pyqs">JEE PYQs</a></div>
+  </div>
+  <div class="band alt"><div class="wrap">
+    <div class="facts">
+      <div class="fact"><div class="big">2</div><span>stages: Main, then Advanced</span></div>
+      <div class="fact"><div class="big">3</div><span>subjects: P, C, M</span></div>
+      <div class="fact"><div class="big">11+12</div><span>full NCERT syllabus base</span></div>
+    </div>
+    <div class="syll">
+      <div class="tile"><h3>Mathematics</h3><ul><li>Sets, relations, functions</li><li>Complex numbers, quadratics</li><li>Sequences, binomial, P&amp;C</li><li>Coordinate geometry, conics</li><li>Limits, derivatives, integrals</li><li>Differential equations</li><li>Vectors, 3D geometry</li><li>Matrices, determinants, probability</li></ul></div>
+      <div class="tile"><h3>Physics</h3><ul><li>Units, kinematics, laws of motion</li><li>Work, energy, rotation</li><li>Gravitation, fluids, SHM, waves</li><li>Thermodynamics, kinetic theory</li><li>Electrostatics, current, magnetism</li><li>EMI, AC, EM waves</li><li>Optics, modern physics</li><li>Semiconductors, experimental skills</li></ul></div>
+      <div class="tile"><h3>Chemistry</h3><ul><li>Mole concept, atomic structure</li><li>Bonding, thermodynamics, equilibrium</li><li>Electrochemistry, kinetics, solutions</li><li>Periodicity, p, d and f block</li><li>Coordination compounds</li><li>GOC, hydrocarbons, haloalkanes</li><li>Alcohols to amines</li><li>Biomolecules, practical chemistry</li></ul></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- NEET -->
+<section class="view" id="v-neet">
+  <div class="hero wrap">
+    <div class="eyebrow">Coaching</div>
+    <h1>NEET UG.</h1>
+    <p class="lede">Biology straight from the NCERT, with Physics and Chemistry drilled until the numericals feel easy.</p>
+    <div class="cta"><a class="btn" href="#practice" data-preset="NEET">Practise NEET questions</a><a class="btn ghost" href="#pyqs">NEET PYQs</a></div>
+  </div>
+  <div class="band alt"><div class="wrap">
+    <div class="facts">
+      <div class="fact"><div class="big">Bio</div><span>half the paper: Botany + Zoology</span></div>
+      <div class="fact"><div class="big">NCERT</div><span>Class 11 &amp; 12, line by line</span></div>
+      <div class="fact"><div class="big">3</div><span>subjects: P, C, B</span></div>
+    </div>
+    <div class="syll">
+      <div class="tile"><h3>Biology</h3><ul><li>Diversity in the living world</li><li>Structural organisation</li><li>Cell structure and function</li><li>Plant physiology</li><li>Human physiology</li><li>Reproduction</li><li>Genetics and evolution</li><li>Biology and human welfare, biotech, ecology</li></ul></div>
+      <div class="tile"><h3>Physics</h3><ul><li>Mechanics and gravitation</li><li>Properties of matter</li><li>Thermodynamics</li><li>Oscillations and waves</li><li>Electrostatics, current electricity</li><li>Magnetism, EMI, AC</li><li>Optics</li><li>Modern physics, electronic devices</li></ul></div>
+      <div class="tile"><h3>Chemistry</h3><ul><li>Basic concepts, atomic structure</li><li>Chemical bonding</li><li>Thermodynamics, equilibrium</li><li>Redox, electrochemistry, kinetics</li><li>Inorganic: blocks, coordination</li><li>Organic: GOC to amines</li><li>Biomolecules</li><li>Practical chemistry</li></ul></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- PYQS -->
+<section class="view" id="v-pyqs">
+  <div class="band">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Exam papers</div><h2>Previous Year Questions.</h2><p class="muted">Official papers year by year, with our solved practice sets alongside.</p></div><a class="btn" href="#practice" data-preset="PYQ">Solve PYQ-pattern set</a></div>
+      <div class="grid g2" id="pyqGrid"></div>
+      <p class="note">Year buttons open the official board or exam website, where each year's papers and answer keys are published. Our video solutions appear here as they go live on the channel.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRACTICE -->
+<section class="view" id="v-practice">
+  <div class="band alt">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Practice</div><h2>Practice questions.</h2><p class="muted">Choose an answer to see if you are right and read the full solution.</p></div></div>
+      <div class="quiz">
+        <div class="filters">
+          <div><label for="fTrack">Track</label><select id="fTrack"></select></div>
+          <div><label for="fSubject">Subject</label><select id="fSubject"></select></div>
+          <div><label for="fType">Question type</label><select id="fType"><option value="all">All questions</option><option value="pyq">PYQ pattern</option><option value="practice">Practice</option></select></div>
+          <div class="score"><div><b id="sRight">0</b><span>correct</span></div><div><b id="sDone">0</b><span>attempted</span></div></div>
+          <button class="btn ghost small" id="reset" type="button">Reset score</button>
+        </div>
+        <div class="qcard" id="qcard" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="view" id="v-videos">
+  <div class="band">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">YouTube</div><h2>Video lessons.</h2><p class="muted">Every lesson from the Agastya Academy channel, sorted by class and exam.</p></div><a class="btn" id="subBtn" href="#">Subscribe on YouTube</a></div>
+      <div class="banner" id="chanBanner"><div><b>Channel link coming soon.</b><br><span class="muted">Until then, each lesson opens a YouTube search for that topic.</span></div></div>
+      <div class="seg" id="vidFilter" style="margin-bottom:22px"></div>
+      <div class="grid g3" id="vidGrid"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:var(--ink)">Agastya Academy</b><br>School classes 1–12 · CBSE · NCERT · State Boards · JEE · NEET</div>
+    <div>Add to Home Screen on iPhone: Share › Add to Home Screen</div>
+  </div>
+</footer>
+
+<script>
+/* ============ CONFIG: edit these ============ */
+const CONFIG = {
+  channelUrl: "",            // e.g. "https://www.youtube.com/@AgastyaAcademy"
+  channelName: "Agastya Academy",
+  // Add your real videos here: { title, url, track: "School"|"JEE"|"NEET"|"PYQ", cls: "Class 10" or "", subject }
+  videos: [
+    {title:"Real Numbers: HCF and LCM", track:"School", cls:"Class 10", subject:"Mathematics"},
+    {title:"Quadratic Equations in one sitting", track:"School", cls:"Class 10", subject:"Mathematics"},
+    {title:"Trigonometry basics: sin, cos, tan", track:"School", cls:"Class 10", subject:"Mathematics"},
+    {title:"Matrices and Determinants", track:"School", cls:"Class 12", subject:"Mathematics"},
+    {title:"Integration tricks for Boards", track:"School", cls:"Class 12", subject:"Mathematics"},
+    {title:"Fractions made easy", track:"School", cls:"Class 5", subject:"Mathematics"},
+    {title:"JEE: Quadratic equations and roots", track:"JEE", cls:"", subject:"Mathematics"},
+    {title:"JEE: Limits, continuity, differentiability", track:"JEE", cls:"", subject:"Mathematics"},
+    {title:"JEE: Projectile motion", track:"JEE", cls:"", subject:"Physics"},
+    {title:"NEET: Cell, the unit of life", track:"NEET", cls:"", subject:"Biology"},
+    {title:"NEET: Principles of inheritance", track:"NEET", cls:"", subject:"Biology"},
+    {title:"JEE Main PYQ solutions: Calculus", track:"PYQ", cls:"", subject:"Mathematics"}
+  ]
+};
+/* ============================================ */
+
+const ytLink = q => CONFIG.channelUrl
+  ? CONFIG.channelUrl.replace(/\/$/,"") + "/search?query=" + encodeURIComponent(q)
+  : "https://www.youtube.com/results?search_query=" + encodeURIComponent(CONFIG.channelName + " " + q);
+
+/* ---------- curriculum ---------- */
+const BOARDS = ["CBSE / NCERT","Telangana","Andhra Pradesh","Other State Boards"];
+const SUBJECTS = n => n<=2 ? ["Mathematics","English","Environmental Studies*"].map(s=>s.replace("*",""))
+  : n<=5 ? ["Mathematics","English","Environmental Studies","Hindi"]
+  : n<=10 ? ["Mathematics","Science","Social Science","English","Hindi"]
+  : ["Mathematics","Physics","Chemistry","Biology"];
+const MATH = {
+  1:["Numbers 1 to 100","Shapes and space","Addition","Subtraction","Measurement","Patterns","Money","Time"],
+  2:["Numbers up to 1000","Addition with carrying","Subtraction with borrowing","Multiplication basics","Shapes","Measurement","Money","Data handling"],
+  3:["Place value","Addition and subtraction","Multiplication","Division","Fractions basics","Shapes and patterns","Time and calendar","Money"],
+  4:["Large numbers","Multiplication and division","Factors and multiples","Fractions","Geometry: lines and angles","Perimeter and area","Measurement","Data handling"],
+  5:["Numbers and place value","Operations on large numbers","Fractions and decimals","Factors, multiples, HCF, LCM","Angles and shapes","Area and volume","Measurement","Data and patterns"],
+  6:["Patterns in mathematics","Lines and angles","Number play","Data handling and presentation","Prime time","Perimeter and area","Fractions","Playing with constructions","Symmetry","The other side of zero"],
+  7:["Large numbers around us","Arithmetic expressions","Decimals","Expressions using letter-numbers","Parallel and intersecting lines","Number play","Fractions","Constructions and tilings","Finding common ground","Data and probability"],
+  8:["Rational numbers","Linear equations","Squares and square roots","Cubes and cube roots","Exponents and powers","Algebraic identities","Factorisation","Comparing quantities","Mensuration","Data handling"],
+  9:["Number systems","Polynomials","Coordinate geometry","Linear equations in two variables","Euclid's geometry","Lines and angles","Triangles","Quadrilaterals","Circles","Heron's formula","Surface areas and volumes","Statistics"],
+  10:["Real numbers","Polynomials","Pair of linear equations","Quadratic equations","Arithmetic progressions","Triangles","Coordinate geometry","Introduction to trigonometry","Applications of trigonometry","Circles","Areas related to circles","Surface areas and volumes","Statistics","Probability"],
+  11:["Sets","Relations and functions","Trigonometric functions","Complex numbers and quadratic equations","Linear inequalities","Permutations and combinations","Binomial theorem","Sequences and series","Straight lines","Conic sections","Introduction to 3D geometry","Limits and derivatives","Statistics","Probability"],
+  12:["Relations and functions","Inverse trigonometric functions","Matrices","Determinants","Continuity and differentiability","Application of derivatives","Integrals","Application of integrals","Differential equations","Vector algebra","Three dimensional geometry","Linear programming","Probability"]
+};
+const OTHER = {
+  "Science":["Matter and materials","Living world","Motion and force","Energy, heat and light","Electricity and magnetism","Natural resources","Human body and health","Environment"],
+  "Social Science":["History","Geography","Political science / Civics","Economics","Map work"],
+  "Physics":["Units and measurement","Motion","Laws of motion","Work, energy, power","Gravitation","Thermodynamics","Oscillations and waves","Electrostatics","Current electricity","Magnetism and EMI","Optics","Modern physics"],
+  "Chemistry":["Basic concepts","Structure of atom","Chemical bonding","Thermodynamics","Equilibrium","Redox and electrochemistry","Solutions and kinetics","p, d and f block","Coordination compounds","Organic chemistry basics","Hydrocarbons to amines","Biomolecules"],
+  "Biology":["Diversity of living organisms","Cell biology","Plant physiology","Human physiology","Reproduction","Genetics and evolution","Biology in human welfare","Biotechnology","Ecology"],
+  "English":["Reading comprehension","Grammar","Writing skills","Literature: prose","Literature: poetry"],
+  "Hindi":["पठन","व्याकरण","लेखन","गद्य","पद्य"],
+  "Environmental Studies":["Family and friends","Food","Water","Shelter","Travel","Plants and animals"]
+};
+let board = 0, cls = 10, subj = "Mathematics";
+
+function renderBoards(){
+  const el = document.getElementById("boards");
+  el.innerHTML = BOARDS.map((b,i)=>`<button role="tab" aria-selected="${i===board}" class="${i===board?'on':''}" data-b="${i}">${b}</button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{board=+b.dataset.b;renderBoards();renderPanel();});
+}
+function renderClasses(){
+  const stage = n => n<=5?"Primary":n<=8?"Middle":n<=10?"Secondary":"Senior";
+  const el = document.getElementById("classes");
+  el.innerHTML = Array.from({length:12},(_,i)=>i+1).map(n=>`<button class="${n===cls?'on':''}" data-c="${n}" aria-pressed="${n===cls}"><b>${n}</b><span>${stage(n)}</span></button>`).join("");
+  el.querySelectorAll("button").forEach(b=>b.onclick=()=>{cls=+b.dataset.c; if(!SUBJECTS(cls).includes(subj)) subj="Mathematics"; renderClasses();renderPanel();});
+}
+function renderPanel(){
+  const subs = SUBJECTS(cls);
+  const chs = subj==="Mathematics" ? MATH[cls] : (OTHER[subj]||[]);
+  const hasQ = QB.some(q=>q.cls===cls);
+  const bname = BOARDS[board];
+  document.getElementById("classPanel").innerHTML = `
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline">
+      <h3>Class ${cls} · ${bname}</h3>
+      ${hasQ?`<a class="btn small" href="#practice" data-cls="${cls}">Practise Class ${cls} questions</a>`:""}
+    </div>
+    <div class="subjects">${subs.map(s=>`<button class="chip ${s===subj?'on':''}" data-s="${s}">${s}</button>`).join("")}</div>
+    <ol class="chapters">${chs.map(c=>`<li><span class="t">${c}</span><span class="acts"><a class="btn ghost small" href="${ytLink('Class '+cls+' '+subj+' '+c)}" target="_blank" rel="noopener">Watch</a></span></li>`).join("")}</ol>
+    <p class="note">${board===0?"Chapter list follows the current NCERT textbooks.":"State Board syllabus for "+bname+" follows the NCERT pattern for Mathematics and Science; chapter order and names can differ slightly from your textbook."}</p>`;
+  document.querySelectorAll("#classPanel .chip").forEach(b=>b.onclick=()=>{subj=b.dataset.s;renderPanel();});
+  const pr = document.querySelector("#classPanel [data-cls]");
+  if(pr) pr.onclick=()=>{ preset = {track:"School", cls}; };
+}
+
+/* ---------- question bank ---------- */
+// type: "pyq" = previous-year pattern, "practice" = practice question
+const QB = [
+ // JEE Maths
+ {track:"JEE",subject:"Mathematics",type:"pyq",topic:"Quadratic equations",q:"If α and β are the roots of x² − 5x + 6 = 0, then α² + β² equals",o:["13","25","12","1"],a:0,e:"α + β = 5 and αβ = 6. So α² + β² = (α + β)² − 2αβ = 25 − 12 = 13."},
+ {track:"JEE",subject:"Mathematics",type:"practice",topic:"Limits",q:"lim (x→0) sin 3x / x equals",o:["0","1","3","1/3"],a:2,e:"sin 3x / x = 3 · (sin 3x / 3x). As x → 0, sin 3x / 3x → 1, so the limit is 3."},
+ {track:"JEE",subject:"Mathematics",type:"pyq",topic:"Definite integrals",q:"∫₀^(π/2) sin²x dx equals",o:["π/2","π/4","1","π"],a:1,e:"By the property ∫₀^a f(x)dx = ∫₀^a f(a−x)dx, ∫sin²x = ∫cos²x over [0, π/2]. Their sum is ∫1 dx = π/2, so each is π/4."},
+ {track:"JEE",subject:"Mathematics",type:"practice",topic:"Permutations",q:"In how many ways can the letters of the word LEVEL be arranged?",o:["120","60","30","20"],a:2,e:"5 letters with L repeated twice and E repeated twice: 5! / (2! · 2!) = 120 / 4 = 30."},
+ {track:"JEE",subject:"Mathematics",type:"pyq",topic:"Binomial theorem",q:"The coefficient of x² in the expansion of (1 + x)¹⁰ is",o:["10","45","90","120"],a:1,e:"Coefficient of x^r is ¹⁰C_r. ¹⁰C₂ = (10 × 9)/2 = 45."},
+ {track:"JEE",subject:"Mathematics",type:"practice",topic:"Complex numbers",q:"If z = 1 + i, then z⁴ equals",o:["4","−4","4i","−4i"],a:1,e:"z² = (1 + i)² = 1 + 2i + i² = 2i. So z⁴ = (2i)² = 4i² = −4."},
+ {track:"JEE",subject:"Mathematics",type:"pyq",topic:"Straight lines",q:"The distance between the parallel lines 3x + 4y = 5 and 3x + 4y = 15 is",o:["2","10","5","1"],a:0,e:"For ax + by = c₁ and ax + by = c₂, distance = |c₂ − c₁| / √(a² + b²) = 10 / 5 = 2."},
+ {track:"JEE",subject:"Mathematics",type:"practice",topic:"Differentiation",q:"The derivative of x^x at x = 1 is",o:["0","1","e","2"],a:1,e:"y = x^x ⇒ ln y = x ln x ⇒ y′/y = ln x + 1 ⇒ y′ = x^x(1 + ln x). At x = 1: 1 · (1 + 0) = 1."},
+ // JEE Physics
+ {track:"JEE",subject:"Physics",type:"pyq",topic:"Projectile motion",q:"A ball is thrown at 20 m/s at the angle that gives maximum range on level ground. Taking g = 10 m/s², the range is",o:["20 m","40 m","80 m","10 m"],a:1,e:"Maximum range is at 45°: R = u²/g = 400/10 = 40 m."},
+ {track:"JEE",subject:"Physics",type:"practice",topic:"Current electricity",q:"Resistors of 6 Ω and 3 Ω are connected in parallel. The equivalent resistance is",o:["9 Ω","4.5 Ω","2 Ω","18 Ω"],a:2,e:"R = (6 × 3)/(6 + 3) = 18/9 = 2 Ω."},
+ {track:"JEE",subject:"Physics",type:"practice",topic:"Thermodynamics",q:"For an ideal gas undergoing an isothermal process, the change in internal energy is",o:["Positive","Negative","Zero","Equal to work done"],a:2,e:"Internal energy of an ideal gas depends only on temperature. Temperature is constant, so ΔU = 0 and Q = W."},
+ {track:"JEE",subject:"Physics",type:"pyq",topic:"Gravitation",q:"The escape velocity of a body from the Earth's surface",o:["Depends on the mass of the body","Is independent of the mass of the body","Depends on the direction of projection only","Is zero at the poles"],a:1,e:"vₑ = √(2GM/R). It depends on the Earth's mass M and radius R, not on the mass of the body or its direction (ignoring air)."},
+ // JEE Chemistry
+ {track:"JEE",subject:"Chemistry",type:"practice",topic:"Chemical bonding",q:"The hybridisation of carbon in CO₂ is",o:["sp","sp²","sp³","dsp²"],a:0,e:"Carbon forms two σ bonds and has no lone pairs (steric number 2), so it is sp hybridised and the molecule is linear."},
+ {track:"JEE",subject:"Chemistry",type:"pyq",topic:"Ionic equilibrium",q:"The pH of a 0.001 M HCl solution is",o:["1","2","3","11"],a:2,e:"HCl is a strong acid: [H⁺] = 10⁻³ M, so pH = −log(10⁻³) = 3."},
+ {track:"JEE",subject:"Chemistry",type:"practice",topic:"Mole concept",q:"Number of moles in 22 g of CO₂ is",o:["0.25","0.5","1","2"],a:1,e:"Molar mass of CO₂ = 12 + 32 = 44 g/mol. Moles = 22/44 = 0.5."},
+ // NEET
+ {track:"NEET",subject:"Biology",type:"pyq",topic:"Photosynthesis",q:"The light reactions of photosynthesis take place in the",o:["Stroma","Thylakoid membranes","Mitochondrial matrix","Cytoplasm"],a:1,e:"Photosystems I and II and the electron transport chain sit in the thylakoid membranes. The Calvin cycle runs in the stroma."},
+ {track:"NEET",subject:"Biology",type:"pyq",topic:"Plant kingdom",q:"Which of these is NOT a gymnosperm?",o:["Cycas","Pinus","Ginkgo","Marchantia"],a:3,e:"Marchantia is a liverwort, a bryophyte. Cycas, Pinus and Ginkgo are gymnosperms."},
+ {track:"NEET",subject:"Biology",type:"practice",topic:"Human reproduction",q:"The number of chromosomes in a human sperm cell is",o:["46","23","22","44"],a:1,e:"Gametes are haploid: 22 autosomes + 1 sex chromosome = 23."},
+ {track:"NEET",subject:"Biology",type:"pyq",topic:"Body fluids",q:"Fibrinogen is converted to fibrin by the enzyme",o:["Thrombokinase","Thrombin","Prothrombin","Plasmin"],a:1,e:"Thrombokinase converts prothrombin to thrombin, and thrombin converts soluble fibrinogen to insoluble fibrin threads."},
+ {track:"NEET",subject:"Biology",type:"practice",topic:"Genetics",q:"The phenotypic ratio of Mendel's dihybrid cross in the F₂ generation is",o:["3 : 1","1 : 2 : 1","9 : 3 : 3 : 1","1 : 1 : 1 : 1"],a:2,e:"Two independently assorting genes each giving 3 : 1 combine as (3 : 1)² = 9 : 3 : 3 : 1."},
+ {track:"NEET",subject:"Biology",type:"practice",topic:"Body fluids",q:"Which blood group is called the universal donor?",o:["AB","A","B","O"],a:3,e:"Group O red cells carry neither A nor B antigens, so they are not agglutinated by recipient anti-A or anti-B antibodies (O negative is the safest)."},
+ {track:"NEET",subject:"Biology",type:"pyq",topic:"Chemical coordination",q:"Which hormone is released from the posterior pituitary?",o:["Growth hormone","Oxytocin","TSH","Prolactin"],a:1,e:"The posterior pituitary stores and releases oxytocin and vasopressin (ADH), made in the hypothalamus. The others come from the anterior pituitary."},
+ {track:"NEET",subject:"Physics",type:"practice",topic:"Magnetism",q:"The SI unit of magnetic flux is",o:["Tesla","Weber","Henry","Gauss"],a:1,e:"Magnetic flux Φ = B · A is measured in weber (Wb). Tesla is the unit of magnetic field, 1 T = 1 Wb/m²."},
+ {track:"NEET",subject:"Chemistry",type:"pyq",topic:"Chemical bonding",q:"The bond order of the O₂ molecule is",o:["1","1.5","2","2.5"],a:2,e:"O₂ has 10 bonding and 6 antibonding valence electrons (MO theory). Bond order = (10 − 6)/2 = 2."},
+ // School
+ {track:"School",cls:10,subject:"Mathematics",type:"pyq",topic:"Real numbers",q:"The HCF of 26 and 91 is",o:["13","7","26","1"],a:0,e:"26 = 2 × 13 and 91 = 7 × 13. The common factor is 13."},
+ {track:"School",cls:10,subject:"Mathematics",type:"pyq",topic:"Arithmetic progressions",q:"The 10th term of the AP 2, 7, 12, … is",o:["45","47","52","50"],a:1,e:"a = 2, d = 5. aₙ = a + (n − 1)d = 2 + 9 × 5 = 47."},
+ {track:"School",cls:10,subject:"Mathematics",type:"practice",topic:"Trigonometry",q:"The value of tan 45° + cot 45° is",o:["0","1","2","√2"],a:2,e:"tan 45° = 1 and cot 45° = 1, so the sum is 2."},
+ {track:"School",cls:10,subject:"Mathematics",type:"pyq",topic:"Probability",q:"A die is thrown once. The probability of getting a prime number is",o:["1/3","1/2","2/3","1/6"],a:1,e:"Primes on a die: 2, 3, 5. Probability = 3/6 = 1/2."},
+ {track:"School",cls:10,subject:"Mathematics",type:"practice",topic:"Coordinate geometry",q:"The distance between the points (0, 0) and (3, 4) is",o:["7","5","25","1"],a:1,e:"√((3 − 0)² + (4 − 0)²) = √(9 + 16) = √25 = 5."},
+ {track:"School",cls:12,subject:"Mathematics",type:"pyq",topic:"Determinants",q:"If A is a 3 × 3 matrix with |A| = 4, then |adj A| equals",o:["4","8","16","64"],a:2,e:"|adj A| = |A|^(n−1). For n = 3: 4² = 16."},
+ {track:"School",cls:12,subject:"Mathematics",type:"pyq",topic:"Integrals",q:"∫ eˣ (sin x + cos x) dx equals",o:["eˣ cos x + C","eˣ sin x + C","−eˣ sin x + C","eˣ (sin x − cos x) + C"],a:1,e:"∫ eˣ (f(x) + f′(x)) dx = eˣ f(x) + C. Here f(x) = sin x and f′(x) = cos x."},
+ {track:"School",cls:12,subject:"Mathematics",type:"practice",topic:"Differential equations",q:"The order of the differential equation d²y/dx² + (dy/dx)³ = 0 is",o:["1","2","3","6"],a:1,e:"Order is the highest derivative present, d²y/dx², so the order is 2 (its degree is 1)."},
+ {track:"School",cls:9,subject:"Mathematics",type:"practice",topic:"Polynomials",q:"The degree of the polynomial 4x³ − 2x + 7 is",o:["1","2","3","4"],a:2,e:"Degree is the highest power of x with a non-zero coefficient: x³, so 3."},
+ {track:"School",cls:8,subject:"Mathematics",type:"practice",topic:"Squares and square roots",q:"The square root of 1296 is",o:["34","36","38","26"],a:1,e:"36 × 36 = 1296."},
+ {track:"School",cls:6,subject:"Mathematics",type:"practice",topic:"Prime time",q:"The LCM of 4 and 6 is",o:["24","12","2","10"],a:1,e:"Multiples of 4: 4, 8, 12 … Multiples of 6: 6, 12 … The least common one is 12."},
+ {track:"School",cls:3,subject:"Mathematics",type:"practice",topic:"Multiplication",q:"7 × 8 = ?",o:["54","56","48","64"],a:1,e:"7 groups of 8: 8, 16, 24, 32, 40, 48, 56."},
+ {track:"School",cls:2,subject:"Mathematics",type:"practice",topic:"Addition with carrying",q:"25 + 37 = ?",o:["52","62","61","72"],a:1,e:"5 + 7 = 12: write 2, carry 1. 2 + 3 + 1 = 6. Answer 62."}
+];
+
+/* ---------- practice engine ---------- */
+let preset = null, pool = [], idx = 0, answered = {};
+let score = {right:0, done:0};
+try { const s = JSON.parse(localStorage.getItem("agastya-score")||"null"); if(s) score = s; } catch(e){}
+const saveScore = () => { try{ localStorage.setItem("agastya-score", JSON.stringify(score)); }catch(e){} };
+
+const trackOpts = ["All","JEE","NEET","School"];
+function fillFilters(){
+  const fT = document.getElementById("fTrack");
+  fT.innerHTML = trackOpts.map(t=>`<option value="${t}">${t==="School"?"School (Classes 1–12)":t}</option>`).join("");
+  fT.onchange = ()=>{fillSubjects();build();};
+  document.getElementById("fSubject").onchange = build;
+  document.getElementById("fType").onchange = build;
+  document.getElementById("reset").onclick = ()=>{score={right:0,done:0};answered={};saveScore();showScore();showQ();};
+  fillSubjects();
+}
+function fillSubjects(){
+  const t = document.getElementById("fTrack").value;
+  const subs = [...new Set(QB.filter(q=>t==="All"||q.track===t).map(q=>q.subject))];
+  document.getElementById("fSubject").innerHTML = `<option value="All">All subjects</option>` + subs.map(s=>`<option>${s}</option>`).join("");
+}
+let clsFilter = null;
+function build(){
+  const t = document.getElementById("fTrack").value, s = document.getElementById("fSubject").value, ty = document.getElementById("fType").value;
+  pool = QB.map((q,i)=>({...q,i})).filter(q=>(t==="All"||q.track===t)&&(s==="All"||q.subject===s)&&(ty==="all"||q.type===ty)&&(!clsFilter||q.cls===clsFilter));
+  idx = 0; showQ();
+}
+function showScore(){ document.getElementById("sRight").textContent=score.right; document.getElementById("sDone").textContent=score.done; }
+function showQ(){
+  const c = document.getElementById("qcard");
+  if(!pool.length){ c.innerHTML = `<p class="muted">No questions match these filters yet. Choose another subject or track.</p>`; return; }
+  const q = pool[idx], done = answered[q.i];
+  c.innerHTML = `
+    <div class="qmeta"><span class="pill">${q.track==="School"?"Class "+q.cls:q.track}</span><span class="pill">${q.subject}</span><span class="pill">${q.topic}</span>${q.type==="pyq"?'<span class="pill pyq">PYQ pattern</span>':''}</div>
+    <div class="qtext">${q.q}</div>
+    <div class="opts">${q.o.map((o,j)=>`<button data-j="${j}" ${done!==undefined?"disabled":""} class="${done!==undefined?(j===q.a?"right":(j===done?"wrong":"")):""}"><span class="l">${"ABCD"[j]}</span><span>${o}</span></button>`).join("")}</div>
+    <div class="exp ${done!==undefined?"on":""}"><b>${done===q.a?"Correct.":"Answer: "+"ABCD"[q.a]+"."}</b> ${q.e}</div>
+    <div class="qnav">
+      <button class="btn ghost small" id="prev" ${idx===0?"disabled":""}>‹ Previous</button>
+      <span class="count">${idx+1} of ${pool.length}</span>
+      <span style="display:flex;gap:8px"><a class="btn ghost small" href="${ytLink((q.track==='School'?'Class '+q.cls+' ':q.track+' ')+q.topic)}" target="_blank" rel="noopener">Video</a><button class="btn small" id="next" ${idx===pool.length-1?"disabled":""}>Next ›</button></span>
+    </div>`;
+  c.querySelectorAll(".opts button").forEach(b=>b.onclick=()=>{
+    const j=+b.dataset.j; answered[q.i]=j; score.done++; if(j===q.a) score.right++; saveScore(); showScore(); showQ();
+  });
+  c.querySelector("#prev").onclick=()=>{idx--;showQ();};
+  c.querySelector("#next").onclick=()=>{idx++;showQ();};
+}
+function applyPreset(){
+  const fT=document.getElementById("fTrack"), fTy=document.getElementById("fType");
+  clsFilter = null;
+  if(!preset){ return; }
+  if(preset==="PYQ"){ fT.value="All"; fillSubjects(); fTy.value="pyq"; }
+  else if(preset==="JEE"||preset==="NEET"){ fT.value=preset; fillSubjects(); fTy.value="all"; }
+  else if(preset.track==="School"){ fT.value="School"; fillSubjects(); fTy.value="all"; clsFilter=preset.cls; }
+  preset=null; build();
+}
+
+/* ---------- PYQ library ---------- */
+const PAPERS = [
+  {k:"Engineering",t:"JEE Main",d:"Conducted by NTA. Both sessions each year, with answer keys.",u:"https://jeemain.nta.nic.in/"},
+  {k:"Engineering",t:"JEE Advanced",d:"Conducted by the IITs. Past papers and answer keys are kept in the archive.",u:"https://jeeadv.ac.in/"},
+  {k:"Medical",t:"NEET UG",d:"Conducted by NTA. Question papers with final answer keys.",u:"https://neet.nta.nic.in/"},
+  {k:"Boards",t:"CBSE Class 10 & 12",d:"Sample papers, marking schemes and previous papers from CBSE Academic.",u:"https://cbseacademic.nic.in/"},
+  {k:"Boards",t:"Telangana SSC & Intermediate",d:"Model and previous papers from the Telangana boards.",u:"https://bse.telangana.gov.in/"},
+  {k:"Boards",t:"Andhra Pradesh SSC & Intermediate",d:"Model and previous papers from the AP boards.",u:"https://bse.ap.gov.in/"}
+];
+function renderPYQ(){
+  const yrs=[2026,2025,2024,2023,2022,2021,2020,2019];
+  document.getElementById("pyqGrid").innerHTML = PAPERS.map(p=>`
+    <div class="tile paper"><span class="k">${p.k}</span><h3>${p.t}</h3><p class="muted" style="font-size:15px">${p.d}</p>
+      <div class="years">${yrs.map(y=>`<a href="${p.u}" target="_blank" rel="noopener">${y}</a>`).join("")}</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:6px"><a class="btn small" href="${p.u}" target="_blank" rel="noopener">Official papers</a><a class="btn ghost small" href="${ytLink(p.t+' PYQ solutions')}" target="_blank" rel="noopener">Video solutions</a></div>
+    </div>`).join("");
+}
+
+/* ---------- videos ---------- */
+const GRAD = {School:["#0a66d8","#5aa2ff"],JEE:["#1d1d1f","#4a4a52"],NEET:["#1f8a4c","#5cc98a"],PYQ:["#c46a00","#ffb340"]};
+let vf = "All";
+function renderVideos(){
+  const ch = CONFIG.channelUrl;
+  const sub = document.getElementById("subBtn");
+  sub.href = ch ? ch.replace(/\/$/,"")+"?sub_confirmation=1" : ytLink("");
+  sub.target="_blank"; sub.rel="noopener";
+  document.getElementById("chanBanner").style.display = ch ? "none" : "flex";
+  const cats = ["All","School","JEE","NEET","PYQ"];
+  const fe = document.getElementById("vidFilter");
+  fe.innerHTML = cats.map(c=>`<button class="${c===vf?'on':''}" data-v="${c}">${c==="PYQ"?"PYQ solutions":c}</button>`).join("");
+  fe.querySelectorAll("button").forEach(b=>b.onclick=()=>{vf=b.dataset.v;renderVideos();});
+  const list = CONFIG.videos.filter(v=>vf==="All"||v.track===vf);
+  document.getElementById("vidGrid").innerHTML = list.map(v=>{const g=GRAD[v.track]||GRAD.School;return `
+    <a class="tile vid" href="${v.url||ytLink(v.title)}" target="_blank" rel="noopener">
+      <div class="thumb" style="background:linear-gradient(135deg,${g[0]},${g[1]})">${v.title}<span class="play" aria-hidden="true"><svg width="14" height="16" viewBox="0 0 14 16"><path d="M0 0l14 8-14 8z" fill="#fff"/></svg></span></div>
+      <div class="body"><b>${v.title}</b><small>${[v.cls||v.track,v.subject].join(" · ")}</small></div>
+    </a>`;}).join("");
+}
+
+/* ---------- routing ---------- */
+const VIEWS=["home","school","jee","neet","pyqs","practice","videos"];
+function route(){
+  const h=(location.hash||"#home").slice(1), v=VIEWS.includes(h)?h:"home";
+  VIEWS.forEach(x=>document.getElementById("v-"+x).classList.toggle("on",x===v));
+  document.querySelectorAll("#links a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));
+  if(v==="practice") applyPreset();
+  window.scrollTo(0,0);
+}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-preset]"); if(a) preset=a.dataset.preset;});
+document.getElementById("enq").addEventListener("submit",e=>{
+  e.preventDefault();
+  const n=document.getElementById("enq-name").value.trim();
+  document.getElementById("enq-ok").textContent = `Thank you${n?", "+n:""}. Your details are noted on this device; connect a form service to receive enquiries.`;
+});
+
+document.getElementById("qcount").textContent = QB.length;
+renderBoards(); renderClasses(); renderPanel(); fillFilters(); build(); showScore(); renderPYQ(); renderVideos();
+window.addEventListener("hashchange",route); route();
+</script>
+<a href="../index.html" aria-label="Back to all academies" style="position:fixed;left:14px;bottom:calc(14px + env(safe-area-inset-bottom));z-index:9999;display:flex;align-items:center;gap:6px;height:44px;padding:0 16px;border-radius:999px;background:#1d1d1f;color:#fff;font:600 14px/1 -apple-system,Roboto,Arial,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.28)">&#8962; Academies</a>
+</body>
+</html>
