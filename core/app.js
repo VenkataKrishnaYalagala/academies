@@ -6,6 +6,7 @@
   var KEY = "progress:" + S.id, user = null, fb = null;
   var done = {};
   try { done = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) { done = {}; }
+  if (!done || typeof done !== "object" || Array.isArray(done)) done = {};
 
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function save() {
@@ -89,7 +90,8 @@
   function lesson(g, c, li, si) {
     var G = S.groups[g], C = G.courses[c], L = lessonsOf(C), l = L[li];
     if (!l) { location.hash = "c/" + g + "/" + c; return; }
-    var steps = stepsOf(l); if (si >= steps.length) si = steps.length - 1;
+    var steps = stepsOf(l);
+    si = Number.isInteger(si) && si >= 0 ? Math.min(si, steps.length - 1) : 0;
     var kind = steps[si], key = g + "/" + c + "/" + li, last = si === steps.length - 1;
     var nextHash = last ? (li + 1 < L.length ? "l/" + g + "/" + c + "/" + (li + 1) + "/0" : "c/" + g + "/" + c) : "l/" + g + "/" + c + "/" + li + "/" + (si + 1);
     var nextLabel = last ? (li + 1 < L.length ? "Next lesson" : "Finish course") : (steps[si + 1] === "practice" ? "Next: practice" : "Next: previous-year questions");
